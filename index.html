@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Binary player</title>
+    <link rel='stylesheet' href='main.css'>
+</head>
+<body>
+    <div class="card" id="card">
+            <div class="navbar" id="navbar">
+                <div class="bar" id="bar">
+                        <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Show library and liked songs">
+                        <div class="home-menu-group" id="home-menu-group">
+                            <label class="nav-toggle-button" id="nav-toggle-button" for="nav-toggle" aria-hidden="true"></label>
+                            <img id="house" src="D:\OneDrive\Desktop\musicplay\asset\house.svg" role="button" tabindex="0" aria-label="Home">
+                        </div>
+                            <img id="search" src="D:\OneDrive\Desktop\musicplay\asset\search.svg" role="button" tabindex="0" aria-label="Search">
+                          <div class="mobile-menu" id="mobile-menu">
+                            <img id="library-big" src="D:\OneDrive\Desktop\musicplay\asset\library-big.svg" role="button" tabindex="0" aria-label="Your library">
+                            <img id="liked-songs-icon" src="D:\OneDrive\Desktop\musicplay\asset\heart.svg" role="button" tabindex="0" aria-label="Liked songs">
+                        </div>
+                    <img id="user-icon" src="D:\OneDrive\Desktop\musicplay\asset\circle-user-round.svg" role="button" tabindex="0" aria-label="Profile">
+                </div>
+                <div class="popup-menu" id="search-menu" hidden>
+                    <label for="track-search">Search this library</label>
+                    <input id="track-search" type="search" placeholder="Search songs">
+                    <p id="search-result" role="status">Search the current playlist.</p>
+                </div>
+                <div class="popup-menu" id="library-menu" hidden>
+                    <h2>Your library</h2>
+                    <p id="library-content">Olitemba</p>
+                    <label for="local-audio-upload">Add songs from this device</label>
+                    <input id="local-audio-upload" type="file" accept="audio/*" multiple>
+                    <p id="upload-status" role="status">Selected files stay in this session; they are not uploaded or saved.</p>
+                </div>
+                <div class="popup-menu" id="liked-menu" hidden>
+                    <h2>Liked songs</h2>
+                    <p id="liked-song-list">No liked songs yet.</p>
+                </div>
+                <div class="popup-menu" id="profile-menu" hidden>
+                    <h2>Profile</h2>
+                    <p>Guest profile</p>
+                    <p>Listening history is not collected. A future backend will require your opt-in.</p>
+                </div>
+            </div>
+
+        <div class="hero" id="hero"> 
+                <div class="musicbar" id="musicbar">
+                  <img id="album-art" src="D:\OneDrive\Desktop\musicplay\asset\linah.jpg" alt="Album cover for Olitemba">
+                </div>
+                <div class="contets" id="contets">
+                            <div class="ellips" id="ellips">
+                                <img id="ellipsis-icon" src="D:\OneDrive\Desktop\musicplay\asset\ellipsis.svg" role="button" tabindex="0" aria-label="More track options">
+                                <div class="popup-menu" id="track-menu" hidden>
+                                    <h2>Track and sound options</h2>
+                                    <label for="volume-control">Volume</label>
+                                    <input id="volume-control" type="range" min="0" max="1" step="0.01" value="1">
+                                    <p id="volume-level">100%</p>
+                                    <button id="mute-button" type="button" aria-pressed="false">Mute</button>
+                                    <label for="playback-rate">Playback speed</label>
+                                    <select id="playback-rate">
+                                        <option value="0.75">0.75×</option>
+                                        <option value="1" selected>Normal</option>
+                                        <option value="1.25">1.25×</option>
+                                        <option value="1.5">1.5×</option>
+                                        <option value="2">2×</option>
+                                    </select>
+                                    <p class="sound-preview-note">The sound tools below are previews and do not modify audio yet.</p>
+                                    <details class="sound-group" name="sound-options">
+                                        <summary>Equalizer (EQ)</summary>
+                                        <label for="eq-preset">Preset</label>
+                                        <select id="eq-preset">
+                                            <option value="flat">Flat</option>
+                                            <option value="bass">Bass boost</option>
+                                            <option value="treble">Treble boost</option>
+                                        </select>
+                                        <label for="eq-bass">Bass</label>
+                                        <input id="eq-bass" type="range" min="-12" max="12" value="0">
+                                        <label for="eq-mid">Mid</label>
+                                        <input id="eq-mid" type="range" min="-12" max="12" value="0">
+                                        <label for="eq-treble">Treble</label>
+                                        <input id="eq-treble" type="range" min="-12" max="12" value="0">
+                                    </details>
+                                    <details class="sound-group" name="sound-options">
+                                        <summary>Audio Effects (FX)</summary>
+                                        <label for="audio-effect">Effect</label>
+                                        <select id="audio-effect">
+                                            <option>None</option>
+                                            <option>Echo</option>
+                                            <option>Reverb</option>
+                                        </select>
+                                    </details>
+                                    <details class="sound-group" name="sound-options">
+                                        <summary>Audio Enhancement</summary>
+                                        <label class="sound-checkbox" for="audio-enhancement">
+                                            <input id="audio-enhancement" type="checkbox">
+                                            Enable enhancement
+                                        </label>
+                                    </details>
+                                    <details class="sound-group" name="sound-options">
+                                        <summary>Audio Filtering</summary>
+                                        <label for="audio-filter">Filter</label>
+                                        <select id="audio-filter">
+                                            <option>Off</option>
+                                            <option>Low-pass</option>
+                                            <option>High-pass</option>
+                                        </select>
+                                        <label for="filter-cutoff">Cutoff</label>
+                                        <input id="filter-cutoff" type="range" min="100" max="10000" value="5000">
+                                    </details>
+                                    <details class="sound-group" name="sound-options">
+                                        <summary>Sound Mixing</summary>
+                                        <label for="mix-balance">Stereo balance</label>
+                                        <input id="mix-balance" type="range" min="-100" max="100" value="0">
+                                        <p id="mix-balance-value">Center</p>
+                                    </details>
+                                    <details class="sound-group" name="sound-options">
+                                        <summary>Audio Visualization</summary>
+                                        <label class="sound-checkbox" for="visualization-toggle">
+                                            <input id="visualization-toggle" type="checkbox">
+                                            Show preview
+                                        </label>
+                                        <div id="visualizer-preview" class="visualizer-preview" hidden aria-hidden="true">
+                                            <span></span><span></span><span></span><span></span><span></span>
+                                            <span></span><span></span><span></span><span></span>
+                                        </div>
+                                    </details>
+                                    <hr>
+                                    <button id="queue-action" type="button">Add to queue</button>
+                                    <p id="queue-status" role="status"></p>
+                                </div>
+                            </div>
+                
+                           <img id="headset-icon" src="D:\OneDrive\Desktop\musicplay\asset\headset.svg"><img id="audio-lines-icon" src="D:\OneDrive\Desktop\musicplay\asset\audio-lines.svg"><span id="album-source">Album information unavailable</span>
+                     <div class="play" id="play">
+                        <div class="track-info">
+                            <p id="track-title">Olitemba</p>
+                            <span id="artist-name" class="artist-name">Linah</span>
+                        </div>
+                        <img id="like-button-icon" src="D:\OneDrive\Desktop\musicplay\asset\heart.svg" alt="" role="button" tabindex="0" aria-label="Like song" aria-pressed="false">
+                       </div>
+                     <input id="seek-bar" type="range" min="0" max="100" value="0" aria-label="Track progress">
+                    <div class="playback-time">
+                          <span id="elapsed-time">0:00</span>
+                          <span id="duration-time">0:00</span>
+                    </div>
+                    <p id="player-status" role="status">Choose a local song to play.</p>
+                    <div class="playback" id="playback">
+                     <img id="shuffle-icon" src="D:\OneDrive\Desktop\musicplay\asset\shuffle.svg" role="button" tabindex="0" aria-label="Shuffle" aria-pressed="false">
+                     <img id="skip-back-icon" src="D:\OneDrive\Desktop\musicplay\asset\skip-back.svg" role="button" tabindex="0" aria-label="Previous track">
+                     <img id="play-icon" src="D:\OneDrive\Desktop\musicplay\asset\play.svg" role="button" tabindex="0" aria-label="Play">
+                     <img id="skip-forward-icon" src="D:\OneDrive\Desktop\musicplay\asset\skip-forward.svg" role="button" tabindex="0" aria-label="Next track">
+                     <img id="repeat-icon" src="D:\OneDrive\Desktop\musicplay\asset\repeat.svg" role="button" tabindex="0" aria-label="Repeat" aria-pressed="false">
+                   </div>
+                </div>
+            </div>
+        </div>
+        <audio id="audio-player" preload="metadata"></audio>
+        <script src="main.js"></script>
+</body>
+</html>
