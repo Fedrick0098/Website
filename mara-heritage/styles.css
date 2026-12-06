@@ -50,3 +50,44 @@ footer>p{font-size:19px}
  .sources strong{font-size:18px}
  .sources small{font-size:13px}
 }
+/* Layout stability and content visibility fixes */
+html{scroll-padding-top:24px}
+body{overflow-x:hidden}
+section,header,footer{position:relative}
+.hero{min-height:680px;height:auto;padding-bottom:100px;background-position:center 48%;background-size:cover}
+.hero-copy{padding-top:clamp(76px,10vw,130px);padding-bottom:40px}
+.hero h1{line-height:1.08;overflow-wrap:normal}
+.intro{align-items:center}
+.intro img{display:block;min-height:300px;height:clamp(300px,34vw,440px);object-fit:cover}
+.heading{align-items:flex-start}
+.community-grid{grid-auto-rows:minmax(250px,auto);align-items:stretch}
+.community-grid article{position:relative;min-height:260px;height:auto;overflow:visible}
+.community-grid article div{position:relative;inset:auto;min-height:260px;height:100%;justify-content:flex-end;background:linear-gradient(0deg,#0a120eee,#17231e 100%)}
+.community-grid p{overflow-wrap:anywhere}
+.facts{gap:22px}
+.facts>div{min-width:0}
+.sources>a{min-width:0}
+.sources>a span{min-width:0}
+.sources small{overflow-wrap:anywhere}
+footer{overflow-wrap:anywhere}
+.contact-section{background:#d9d0bd;padding:90px 0}
+.contact-inner{display:flex;justify-content:space-between;align-items:center;gap:40px}
+.contact-inner>div{max-width:650px}
+.contact-inner label{font-size:11px;letter-spacing:2px;color:var(--rust);font-weight:700}
+.contact-inner h2{font:600 clamp(42px,5vw,64px)/1.1 var(--serif);margin:12px 0 18px}
+.contact-inner h2 i{color:var(--rust)}
+.contact-inner p{font-size:16px;line-height:1.8;color:#5d655c}
+.contact-link{display:inline-block;flex-shrink:0;background:var(--ink);color:var(--cream);padding:17px 22px;font-size:14px;font-weight:700}
+@media(max-width:700px){
+ .hero{min-height:650px;padding-bottom:85px}
+ .hero-copy{padding-top:88px}
+ .hero h1{font-size:clamp(48px,12vw,64px);letter-spacing:-1.5px}
+ .intro{gap:22px}
+ .community-grid{grid-template-columns:1fr}
+ .community-grid article,.community-grid article:first-child{min-height:0}
+ .community-grid article div{min-height:0;padding:24px}
+ .contact-inner{display:block}
+ .contact-link{margin-top:20px}
+ .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sources>a{grid-template-columns:28px minmax(0,1fr) 16px}
+}
