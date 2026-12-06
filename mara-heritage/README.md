@@ -35,5 +35,18 @@ This is a front-end website. Saved stories and submitted drafts remain in the vi
 7. University of Dar es Salaam Repository — Mara River Basin identity research: https://libraryrepository.udsm.ac.tz/bitstreams/0edf644f-c680-42be-82cb-d82c2234e27e/download
 8. Ministry of Foreign Affairs — Mara Day: https://www.foreign.go.tz/resources/view/maadhimisho-ya-tisa-ya-siku-ya-mara-yafikia-tamati-wilayani-butiama-1
 
+## Mara Region scenery and image credits
+The dedicated scenery section focuses on the northern Serengeti / Mara River area within Mara Region. It includes:
+- Rainstorm over the Mara River — Christoph Strässler, CC BY-SA 2.0: https://commons.wikimedia.org/wiki/File:Rainstorm_at_Mara_River,_Serengeti,_Tanzania.jpg
+- Wildebeest crossing the Mara River — Eric Kilby, CC BY-SA 2.0: https://commons.wikimedia.org/wiki/File:Gnus_Crossing_the_River.jpg
+- Wildebeest entering the Mara River — Eric Kilby, CC BY-SA 2.0: https://commons.wikimedia.org/wiki/File:Wildebeest_enter_the_Mara_River.jpg
+
+Official TANAPA geographic and conservation references:
+- Mara River Migration Crossings Guideline: https://www.tanzaniaparks.go.tz/uploads/publications/en-1682869509-MARARIVERCROSSINGGUIDELINE.pdf
+- TANAPA General Brochure (Serengeti section): https://www.tanzaniaparks.go.tz/uploads/publications/en-1581671752-TANAPA%20GENERAL%20BROCHURES%202020-WEBSITE%20%281%29.pdf
+- TANAPA Media Center: https://www.tanzaniaparks.go.tz/corporate/mediacenter
+
+The photographs are Wikimedia Commons images, not TANAPA-owned photographs. Their individual credits and licence links are shown beside the images. TANAPA publications provide the official regional and conservation context; TANAPA-owned images should only be embedded after direct file access and reuse permission are confirmed.
+
 ## Editorial and media notes
 Population figures refer to the 2022 census. Ethnic identities are diverse and should not be reduced to stereotypes. Archaeological interpretations are preliminary where noted. Stock imagery is illustrative and not verified photography of Mara communities or specific sites. Google Fonts and Unsplash images require internet access. Before public launch, include permission-based oral histories, locally sourced photographs and community review.
