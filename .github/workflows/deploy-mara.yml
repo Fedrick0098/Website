@@ -6,13 +6,16 @@ on:
       - "mara-heritage/**"
       - ".github/workflows/deploy-mara.yml"
   workflow_dispatch:
+
 permissions:
   contents: read
   pages: write
   id-token: write
+
 concurrency:
-  group: "pages"
+  group: pages
   cancel-in-progress: true
+
 jobs:
   deploy:
     environment:
@@ -22,12 +25,17 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Configure Pages
-        uses: actions/configure-pages@v5\n        with:\n          enablement: true
-      - name: Upload site artifact
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload website
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "mara-heritage"
-      - name: Deploy to GitHub Pages
+          path: mara-heritage
+
+      - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4
