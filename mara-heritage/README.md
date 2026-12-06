@@ -14,7 +14,7 @@ A responsive cultural and historical website about Mara Region, Tanzania. Built 
 - Story detail dialogs.
 - Save/remove reading-list items using browser localStorage.
 - Community story draft form saved locally in the browser (not uploaded or published).
-- English/Swahili interface-label switch.
+- English/Kiswahili language toggle for the page's main text, with the visitor's choice saved in their browser.
 - Mobile navigation, scroll-to-top and reveal animations.
 
 ## Project files
